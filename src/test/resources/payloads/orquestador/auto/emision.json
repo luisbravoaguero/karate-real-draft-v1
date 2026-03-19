@@ -1,0 +1,112 @@
+{
+  "cabecera" : {
+    "codigoAplicacion" : "INT",
+    "codigoModulo" : 22
+  },
+  "poliza" : {
+    "fraccionamiento" : {
+      "codFraccPago" : "10001",
+      "nomFraccPago" : null,
+      "numCuotas" : null
+    },
+    "fecEfecSpto" : "10/01/2024",
+    "fecVctoSpto" : "10/01/2025",
+    "codAgt" : "20755",
+    "pctDctoComercial" : "0",
+    "pctDctoAgente" : "0",
+    "moneda" : {
+      "codMon" : "2"
+    },
+    "mcaMapfreDolares" : "N",
+    "impMapfreDolares" : "0"
+  },
+  "producto" : {
+    "codCia" : "1",
+    "codRamo" : "301",
+    "numPolizaGrupo" : "",
+    "codModalidad" : "30118"
+  },
+  "riesgoAutos" : [ {
+    "codDepartamento" : "7",
+    "codProvincia" : "67",
+    "codDistrito" : "1",
+    "codMarcaVehiculo" : "30",
+    "codModeloVehiculo" : "284",
+    "txtVersion" : "",
+    "nomModeloImp" : "RUSH SIN VERSION",
+    "anioFabricacionVehiculo" : "2022",
+    "codUsoVehiculo" : "8",
+    "sumaAseguradaVehiculo" : "15000",
+    "tipVolanteVehiculo" : "I",
+    "tipVehiculo" : "1",
+    "numPlacaVehiculo" : "E/T",
+    "numSerieVehiculo" : "2VWF4N1X125K9JW2",
+    "mcaNuevoVehiculo" : "N",
+    "codColorVehiculo" : "25",
+    "numInspec" : "1234567",
+    "numMotorVehiculo" : "MAXA1A934930",
+    "endosatario" : {
+      "tipDocumEndosatario" : "RUC",
+      "codDocumEndosatario" : ""
+    },
+    "asegurado" : {
+      "tipDocum" : "DNI",
+      "codDocum" : "71385492",
+      "nombre" : "YHULISA",
+      "apePaterno" : "PARISACA",
+      "apeMaterno" : "CHURA",
+      "fecNacimiento" : "14/07/1998",
+      "mcaSexo" : "1",
+      "estadoCivil" : "",
+      "codProfesion" : "3",
+      "tipActEconomica" : "6720",
+      "email" : "yhulisa85@gmail.com",
+      "tlfNumero" : "959198008",
+      "tlfMovil" : "959198008",
+      "direccion" : [ {
+        "codDepartamento" : "6",
+        "codProvincia" : "61",
+        "codDistrito" : "2",
+        "tipDomicilio" : "",
+        "nomDomicilio" : "JR LAS GARDENIAS",
+        "tipNumero" : "",
+        "descNumero" : "",
+        "tipInterior" : "",
+        "nroInterior" : "",
+        "tipZona" : "",
+        "nomZona" : "",
+        "refDireccion" : ""
+      } ]
+    }
+  } ],
+  "contratante" : {
+    "nacionalidad" : "",
+    "tipDocum" : "DNI",
+    "codDocum" : "71385492",
+    "nombre" : "YHULISA",
+    "apePaterno" : "PARISACA",
+    "apeMaterno" : "CHURA",
+    "fecNacimiento" : "14/07/1998",
+    "mcaSexo" : "1",
+    "estadoCivil" : "",
+    "codProfesion" : "3",
+    "tipActEconomica" : "6720",
+    "email" : "yhulisa85@gmail.com",
+    "tlfNumero" : "959198008",
+    "tlfMovil" : "959198008",
+    "direccion" : [ {
+      "codDepartamento" : "6",
+      "codProvincia" : "61",
+      "codDistrito" : "2",
+      "tipDomicilio" : "",
+      "nomDomicilio" : "JR LAS GARDENIAS",
+      "tipNumero" : "",
+      "descNumero" : "",
+      "tipInterior" : "",
+      "nroInterior" : "",
+      "tipZona" : "",
+      "nomZona" : "",
+      "refDireccion" : ""
+    } ]
+  }
+}

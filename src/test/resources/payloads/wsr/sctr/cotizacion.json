@@ -1,0 +1,44 @@
+{
+  "cabecera": {
+    "codigoAplicacion": "INT",
+    "codigoModulo": "22",
+    "codigoUsuario": "apimafpre"
+  },
+  "contratante": {
+    "codDocum": "20538995364",
+    "nombre": "SAGA FALABELLA S.A.",
+    "tipDocum": "RUC"
+  },
+  "mcaGuardado": "N",
+  "poliza": {
+    "codActRiesgo": 111001,
+    "codAgt": 9808,
+    "codFormaDeclaracion": 1,
+    "fecEfecSpto": "01/12/2025",
+    "fecVctoSpto": "01/01/2026",
+    "moneda": {
+      "codMon": 1
+    },
+    "tipoPeriodo": "N",
+    "mcaDeclaracionPosterior": true
+  },
+  "producto": {
+    "codCia": 2,
+    "codRamo": 701,
+    "mcaEmiteSalud": "S"
+  },
+  "riesgoSCTR": [
+    {
+      "impPlanillaPension": 2800,
+      "impPlanillaSalud": 2800,
+      "nomCategoriaPension": "Empleados",
+      "nomCategoriaSalud": "Empleados",
+      "nomCentroRiesgoPension": "Empleados",
+      "nomCentroRiesgoSalud": "Empleados",
+      "numAsegPension": 1,
+      "numAsegSalud": 1,
+      "numRiesgoPension": 1,
+      "numRiesgoSalud": 1
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "payPeriodCode": 1,
+  "remunerationNum": 16,
+  "contractData": {
+    "policyId": "",
+    "companyId": "2",
+    "endorsementNumber": 0,
+    "applicationNumber": 1,
+    "applicationEndorsementNumber": 0,
+    "policyRetainedInd": "N",
+    "branchCode": "610",
+    "effectiveDate": "wfwfew",
+    "dueDate": "wefwfw",
+    "captureDate": "2023-09-27T21:14:42.023Z",
+    "currencyIsoCode": {
+      "currencyIsoCode": "PEN"
+    }
+  },
+  "clientData": {
+    "identificationMethod": {
+      "identityDocumentTypeCode": "RUC",
+      "identityDocumentNumber": "32417541041"
+    },
+    "personName": {
+      "name": "INMACULADA",
+      "firstSurname": "",
+      "secondSurname": ""
+    }
+  },
+  "associatedPolicyId": "",
+  "riskDataLifeLaw": {
+    "branchCode": "610",
+    "employeesNum": 1,
+    "insuredValidationInd": "S",
+    "totNumberInsured": 1,
+    "insuredSalaryAmn": 4800,
+    "maxSalaryValidationInd": "S",
+    "minSalaryExonerateInd": "N",
+    "risksInsuredLifeLaw": [
+      {
+        "insuredIdentificationMethod": {
+          "identityDocumentTypeCode": "DNI",
+          "identityDocumentNumber": "51978978"
+        },
+        "naturalPerson": {
+          "maritalStatusCode": "S",
+          "personName": {
+            "name": "REINALDO",
+            "firstSurname": "CLAUDIA",
+            "secondSurname": "FABIO"
+          },
+          "birthdate": "1964-08-08",
+          "genderCode": "V"
+        },
+        "summaryRiskData": {
+          "riskNumber": 1,
+          "riskCategoryName": "Empleados",
+          "riskOcupationName": "Jefe de Mantenimiento",
+          "riskCenterName": "Empleados de Mantenimiento",
+          "numberOfInsured": 1,
+          "salaryAmn": 4800
+        }
+      }
+    ]
+  }
+}

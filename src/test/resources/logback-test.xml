@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+
+    <!-- Consola -->
+    <appender name="STDOUT" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <!-- Puedes usar un patrón simple o con metadata -->
+            <pattern>%msg%n</pattern>
+            <!-- Alternativa más informativa:
+            <pattern>%d{HH:mm:ss.SSS} %-5level %logger{36} - %msg%n</pattern>
+            -->
+        </encoder>
+    </appender>
+
+    <!-- 🔇 Silenciar ruido de terceros -->
+    <logger name="io.netty" level="WARN"/>
+    <logger name="org.apache.http" level="WARN"/>
+    <logger name="com.jayway.jsonpath" level="WARN"/>
+
+    <!-- 👇 IMPRESCINDIBLE: Karate en DEBUG para ver request/response -->
+    <logger name="com.intuit.karate" level="DEBUG"/>
+
+    <root level="ERROR">
+        <appender-ref ref="STDOUT"/>
+    </root>
+</configuration>
+
+        <!--<configuration>
+
+            <appender name="FILE" class="ch.qos.logback.core.FileAppender">
+                <file>target/karate-debug.log</file>
+                <append>true</append>
+                <encoder>
+                    <pattern>%date %-5level [%thread] %logger - %msg%n</pattern>
+                </encoder>
+            </appender>
+        -->
+    <!-- Send Karate internal logs to file (not console) -->
+   <!-- <logger name="com.intuit.karate" level="DEBUG" additivity="false">
+        <appender-ref ref="FILE"/>
+    </logger>
+-->
+    <!-- Default: also file -->
+   <!-- <root level="WARN">
+        <appender-ref ref="FILE"/>
+    </root>
+
+</configuration>-->
+
+
+    <!-- <configuration>
+
+        <appender name="FILE" class="ch.qos.logback.core.FileAppender">
+            <file>target/karate-debug.log</file>
+            <append>true</append>
+            <encoder>
+                <pattern>%date %-5level [%thread] %logger - %msg%n</pattern>
+            </encoder>
+        </appender>-->
+
+    <!-- Send Karate internal logs to file (not console) -->
+    <!-- <logger name="com.intuit.karate" level="DEBUG" additivity="false">
+        <appender-ref ref="FILE"/>
+    </logger>-->
+
+    <!-- Default: also file -->
+    <!--   <root level="WARN">
+          <appender-ref ref="FILE"/>
+      </root>-->
+
+    <!-- </configuration>-->

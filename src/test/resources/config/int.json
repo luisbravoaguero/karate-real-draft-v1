@@ -1,0 +1,20 @@
+{
+  "services":{
+    "apinegocio":{
+      "baseUrl":"https://api.pre.mapfre.com.pe",
+      "authorization": "Basic YXBwLWhvd2RlbnByZTo0TysxMk9zemh5"
+    },
+    "orquestador":{
+      "baseUrl":"https://api.pre.mapfre.com"
+    },
+    "postmanecho":{
+      "baseUrl":"https://postman-echo.com"
+    },
+    "serviceB":{
+      "baseUrl":"https://api-b.dev.company.com"
+    },
+    "serviceC":{
+      "baseUrl":"https://api-c.dev.company.com"
+    }
+  }
+}
